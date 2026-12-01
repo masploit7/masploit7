@@ -34,8 +34,7 @@ I enjoy exploring technology through hands-on labs, practical experiments, troub
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-2C2D72?style=for-the-badge)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-
+![CCNA R&S](https://img.shields.io/badge/CCNA_R%26S-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 **Programming & Scripting**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
